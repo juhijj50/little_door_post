@@ -33,10 +33,10 @@ export default {
       {
         "months": 1,
         "currency": "USD",
-        "rateMinor": 1300,
-        "rateDisplay": "$13",
-        "totalMinor": 1300,
-        "totalDisplay": "$13"
+        "rateMinor": 1400,
+        "rateDisplay": "$14",
+        "totalMinor": 1400,
+        "totalDisplay": "$14"
       }
     ]
   }
