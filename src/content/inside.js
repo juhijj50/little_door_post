@@ -2,5 +2,5 @@
  * publish would overwrite it. Change this in the panel instead. */
 export default {
   "published": true,
-  "image": "/media/8ff2f30e-3911-428f-ada4-0f3082890d76.webp"
+  "image": "/media/45862146-1699-483a-9fb3-817c48c7b4ab.webp"
 };
